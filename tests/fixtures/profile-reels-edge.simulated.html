@@ -1,0 +1,27 @@
+<!-- HTML sintético basado en las etiquetas y rutas observadas en Edge. -->
+<style>
+  [data-hover-reel] { display: block; }
+  [data-hover-reel] ul { display: none; }
+  [data-hover-reel]:hover ul { display: flex; gap: 12px; }
+</style>
+<section role="tabpanel">
+  <div>
+    <a href="/example/reel/TileA/?hl=es" data-hover-reel>
+      <div class="cover" style="height:50px; background-image:url('/fixture.svg')"></div>
+      <div><span><svg role="img" aria-label="Ícono de número de reproducciones" width="16" height="16"></svg></span><div><span>25,1&nbsp;mil</span></div></div>
+      <ul><li><span aria-hidden="true"></span><span>12,3&nbsp;mil</span></li><li><span aria-hidden="true"></span><span>69</span></li></ul>
+    </a>
+    <a href="/example/reel/TileB/?hl=es">
+      <div><span><svg role="img" width="16" height="16"><title>Ícono de número de reproducciones</title></svg></span><span>6635</span></div>
+    </a>
+    <a href="/another/reel/Foreign/?hl=es"><span>400 views</span></a>
+  </div>
+</section>
+<div>
+  <a href="/example/reel/TileC/?hl=es" data-hover-reel>
+    <div style="height:50px; background-image:url('/fixture.svg')"></div>
+    <svg role="img" aria-label="Ícono de número de reproducciones" width="16" height="16"></svg><span>17,6 mil</span>
+    <ul><li><span>421</span></li><li><span>662</span></li></ul>
+  </a>
+  <a href="/example/reel/Plain/?hl=es">Enlace sin evidencia de tarjeta</a>
+</div>

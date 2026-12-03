@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Sorter V1",
+  "version": "1.0.3",
+  "description": "Ordena los Reels detectados en un perfil de Instagram y genera un PDF local.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
